@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Administration — Portfolio Max HOUNZA</title>
+<link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/admin.css">
+<script src="../assets/js/admin.js" defer></script>
+</head>
+<body class="adm">
+
+<!-- ============ Connexion ============ -->
+<section id="login" class="adm-login">
+  <div class="adm-login-card">
+    <div class="brand"><span class="brand-mark">MH</span><span>Espace d'administration<small>Portfolio Max HOUNZA</small></span></div>
+    <p class="muted">Connectez-vous avec un jeton d'accès GitHub. Vos modifications sont enregistrées directement dans votre dépôt, puis le site se met à jour automatiquement.</p>
+    <form id="login-form">
+      <div class="adm-grid">
+        <label class="adm-field"><span>Pseudo GitHub</span><input name="owner" required autocomplete="username" placeholder="votre-pseudo"></label>
+        <label class="adm-field"><span>Nom du dépôt</span><input name="repo" required placeholder="portfolio-max-hounza"></label>
+      </div>
+      <label class="adm-field"><span>Jeton d'accès GitHub</span><input name="token" type="password" required autocomplete="current-password" placeholder="github_pat_…"></label>
+      <details class="adm-more"><summary>Options avancées</summary>
+        <div class="adm-grid">
+          <label class="adm-field"><span>Branche</span><input name="branch" placeholder="détectée automatiquement"></label>
+          <label class="adm-field"><span>Dossier du site dans le dépôt</span><input name="prefix" placeholder="vide = racine du dépôt"></label>
+        </div>
+      </details>
+      <label class="adm-checks"><span><input type="checkbox" name="remember" checked> Rester connecté sur cet appareil</span></label>
+      <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">Se connecter</button>
+    </form>
+    <details class="adm-help"><summary>Comment obtenir un jeton d'accès ?</summary>
+      <ol>
+        <li>Ouvrez <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → Fine-grained tokens → Generate new token</a>.</li>
+        <li><strong>Token name :</strong> « Admin portfolio ». <strong>Expiration :</strong> 1 an maximum.</li>
+        <li><strong>Repository access :</strong> <em>Only select repositories</em> → choisissez votre dépôt du portfolio.</li>
+        <li><strong>Permissions → Repository permissions → Contents :</strong> <em>Read and write</em>.</li>
+        <li>Cliquez sur <em>Generate token</em>, copiez-le et collez-le ci-dessus.</li>
+      </ol>
+      <p>Le jeton reste uniquement dans ce navigateur. Ne le partagez avec personne. En cas de doute, supprimez-le sur GitHub et créez-en un autre.</p>
+    </details>
+    <p style="text-align:center;margin:1rem 0 0"><a href="../index.html">← Retour au site</a></p>
+  </div>
+</section>
+
+<!-- ============ Application ============ -->
+<div id="app" hidden>
+  <header class="adm-bar">
+    <div class="container adm-bar-in">
+      <a class="brand" href="../index.html" target="_blank" rel="noopener"><span class="brand-mark">MH</span><span>Administration<small id="repo-label"></small></span></a>
+      <nav class="adm-tabs" role="tablist" aria-label="Sections">
+        <button role="tab" data-tab="projects" aria-selected="true">Projets</button>
+        <button role="tab" data-tab="timeline" aria-selected="false">Parcours</button>
+        <button role="tab" data-tab="certs" aria-selected="false">Certifications</button>
+        <button role="tab" data-tab="settings" aria-selected="false">Réglages</button>
+      </nav>
+      <div class="btn-row"><a class="btn btn-ghost" href="../index.html" target="_blank" rel="noopener">Voir le site ↗</a><button class="btn btn-ghost" id="logout" type="button">Déconnexion</button></div>
+    </div>
+  </header>
+  <main class="container adm-main" id="view"></main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,628 @@
+[
+  {
+    "id": "analyses-donnees-operationnelles",
+    "title": "Analyses de données opérationnelles",
+    "category": "data",
+    "org": "Gozem – Africa's Super App",
+    "period": "Depuis sept. 2026",
+    "status": "en-cours",
+    "role": "Data Analyst Junior",
+    "featured": false,
+    "tools": [
+      "SQL",
+      "Google BigQuery",
+      "Google Sheets"
+    ],
+    "visibility": "verrouille",
+    "lockedNote": ""
+  },
+  {
+    "id": "donnees-financement",
+    "title": "Exploitation des données de financement",
+    "category": "data",
+    "org": "",
+    "period": "",
+    "status": "a-preciser",
+    "role": "",
+    "featured": false,
+    "summary": "",
+    "tools": [],
+    "context": "",
+    "problem": "",
+    "objectives": [],
+    "approach": [],
+    "contribution": [],
+    "results": [],
+    "resultsNote": "",
+    "cover": "",
+    "gallery": [],
+    "links": [],
+    "visibility": "anonymise",
+    "lockedNote": ""
+  },
+  {
+    "id": "analyse-sql-bigquery",
+    "title": "Analyse SQL sur Google BigQuery",
+    "category": "data",
+    "org": "Gozem – Africa's Super App",
+    "period": "Depuis 2026",
+    "status": "en-cours",
+    "role": "Data Analyst Junior",
+    "featured": false,
+    "tools": [
+      "SQL",
+      "Google BigQuery"
+    ],
+    "visibility": "verrouille",
+    "lockedNote": ""
+  },
+  {
+    "id": "analyse-accidents",
+    "title": "Analyse des données d'accidents de véhicules",
+    "category": "data",
+    "org": "Gozem – Africa's Super App",
+    "period": "2026",
+    "status": "en-cours",
+    "role": "Data Analyst Junior, avec l'équipe ESG",
+    "featured": false,
+    "tools": [
+      "SQL",
+      "Google BigQuery",
+      "Google Sheets"
+    ],
+    "visibility": "verrouille",
+    "lockedNote": ""
+  },
+  {
+    "id": "suivi-performance-operationnelle",
+    "title": "Suivi de la performance opérationnelle",
+    "category": "data",
+    "org": "Gozem – Africa's Super App",
+    "period": "2025 – 2026",
+    "status": "realise",
+    "role": "Project Specialist puis Data Analyst Junior",
+    "featured": false,
+    "tools": [
+      "SQL",
+      "Google BigQuery",
+      "Google Sheets"
+    ],
+    "visibility": "verrouille",
+    "lockedNote": ""
+  },
+  {
+    "id": "gozem-process-masterlist",
+    "title": "Gozem Process Masterlist",
+    "category": "ops",
+    "org": "Gozem – Africa's Super App",
+    "period": "",
+    "status": "a-preciser",
+    "role": "",
+    "featured": false,
+    "tools": [],
+    "visibility": "verrouille",
+    "lockedNote": ""
+  },
+  {
+    "id": "ouverture-nouveaux-marches",
+    "title": "Structuration de la capacité d'ouverture de nouveaux marchés",
+    "category": "ops",
+    "org": "Gozem – Africa's Super App",
+    "period": "2025 – 2026",
+    "status": "contribution",
+    "role": "Project Specialist",
+    "featured": false,
+    "tools": [
+      "Formalisation de processus",
+      "Outils de suivi",
+      "Procédures"
+    ],
+    "visibility": "verrouille",
+    "lockedNote": ""
+  },
+  {
+    "id": "customer-journey-mapping",
+    "title": "Customer Journey Mapping",
+    "category": "ops",
+    "org": "",
+    "period": "",
+    "status": "a-preciser",
+    "role": "",
+    "featured": false,
+    "summary": "",
+    "tools": [],
+    "context": "",
+    "problem": "",
+    "objectives": [],
+    "approach": [],
+    "contribution": [],
+    "results": [],
+    "resultsNote": "",
+    "cover": "",
+    "gallery": [],
+    "links": [],
+    "visibility": "anonymise",
+    "lockedNote": ""
+  },
+  {
+    "id": "communication-operationnelle",
+    "title": "Organisation du système de communication opérationnelle",
+    "category": "ops",
+    "org": "",
+    "period": "",
+    "status": "a-preciser",
+    "role": "",
+    "featured": false,
+    "summary": "",
+    "tools": [],
+    "context": "",
+    "problem": "",
+    "objectives": [],
+    "approach": [],
+    "contribution": [],
+    "results": [],
+    "resultsNote": "",
+    "cover": "",
+    "gallery": [],
+    "links": [],
+    "visibility": "anonymise",
+    "lockedNote": ""
+  },
+  {
+    "id": "digitalisation-processus-metiers",
+    "title": "Digitalisation des processus métiers",
+    "category": "ops",
+    "org": "Gozem – Africa's Super App",
+    "period": "2025 – 2026",
+    "status": "realise",
+    "role": "Project Specialist",
+    "featured": false,
+    "tools": [
+      "Formalisation de processus",
+      "Outils de suivi",
+      "Formation des utilisateurs"
+    ],
+    "visibility": "verrouille",
+    "lockedNote": ""
+  },
+  {
+    "id": "suivi-operations-tickets",
+    "title": "Amélioration du suivi des opérations et des tickets",
+    "category": "ops",
+    "org": "Gozem – Africa's Super App",
+    "period": "2025 – 2026",
+    "status": "contribution",
+    "role": "Project Specialist, avec les équipes support et opérations",
+    "featured": false,
+    "tools": [
+      "Suivi d'indicateurs",
+      "Formalisation de processus"
+    ],
+    "visibility": "verrouille",
+    "lockedNote": ""
+  },
+  {
+    "id": "champion-compliance-platform",
+    "title": "Champion Compliance Platform",
+    "category": "digital",
+    "org": "Gozem – Africa's Super App",
+    "period": "2026",
+    "status": "en-cours",
+    "role": "Data Analyst Junior",
+    "featured": false,
+    "tools": [
+      "Google Apps Script",
+      "Automatisation"
+    ],
+    "visibility": "verrouille",
+    "lockedNote": ""
+  },
+  {
+    "id": "gozem-time-tracker",
+    "title": "Gozem Time Tracker",
+    "category": "digital",
+    "org": "Gozem – Africa's Super App",
+    "period": "",
+    "status": "a-preciser",
+    "role": "",
+    "featured": false,
+    "tools": [],
+    "visibility": "verrouille",
+    "lockedNote": ""
+  },
+  {
+    "id": "application-gestion-courriers",
+    "title": "Application de gestion des courriers",
+    "category": "digital",
+    "org": "",
+    "period": "",
+    "status": "a-preciser",
+    "role": "",
+    "featured": false,
+    "summary": "",
+    "tools": [],
+    "context": "",
+    "problem": "",
+    "objectives": [],
+    "approach": [],
+    "contribution": [],
+    "results": [],
+    "resultsNote": "",
+    "cover": "",
+    "gallery": [],
+    "links": [],
+    "visibility": "public",
+    "lockedNote": ""
+  },
+  {
+    "id": "opscontrol-cesdd",
+    "title": "OPScontrol CESDD",
+    "category": "digital",
+    "org": "CESDD",
+    "period": "",
+    "status": "a-preciser",
+    "role": "",
+    "featured": false,
+    "summary": "",
+    "tools": [],
+    "context": "",
+    "problem": "",
+    "objectives": [],
+    "approach": [],
+    "contribution": [],
+    "results": [],
+    "resultsNote": "",
+    "cover": "",
+    "gallery": [],
+    "links": [],
+    "visibility": "public",
+    "lockedNote": ""
+  },
+  {
+    "id": "recupops",
+    "title": "RecupOps",
+    "category": "digital",
+    "org": "",
+    "period": "",
+    "status": "a-preciser",
+    "role": "",
+    "featured": false,
+    "summary": "",
+    "tools": [],
+    "context": "",
+    "problem": "",
+    "objectives": [],
+    "approach": [],
+    "contribution": [],
+    "results": [],
+    "resultsNote": "",
+    "cover": "",
+    "gallery": [],
+    "links": [],
+    "visibility": "public",
+    "lockedNote": ""
+  },
+  {
+    "id": "tiloo",
+    "title": "TILOO",
+    "category": "digital",
+    "org": "",
+    "period": "",
+    "status": "a-preciser",
+    "role": "",
+    "featured": false,
+    "summary": "",
+    "tools": [],
+    "context": "",
+    "problem": "",
+    "objectives": [],
+    "approach": [],
+    "contribution": [],
+    "results": [],
+    "resultsNote": "",
+    "cover": "",
+    "gallery": [],
+    "links": [],
+    "visibility": "public",
+    "lockedNote": ""
+  },
+  {
+    "id": "site-web-cesdd",
+    "title": "Refonte du site web du CESDD",
+    "category": "digital",
+    "org": "Cabinet d'Études Stratégiques pour le Développement Durable (CESDD)",
+    "period": "",
+    "status": "livre",
+    "role": "Responsable Communication / Consultant projets",
+    "featured": true,
+    "summary": "Refonte complète du site du cabinet (design, ergonomie, présentation des prestations) et développement du site institutionnel.",
+    "tools": [],
+    "context": "Le CESDD, cabinet d'études en développement durable, avait besoin d'une présence en ligne à la hauteur de son expertise.",
+    "problem": "Moderniser le site et mieux présenter les prestations du cabinet.",
+    "objectives": [
+      "Améliorer le design et l'ergonomie du site.",
+      "Mieux présenter les prestations du cabinet.",
+      "Renforcer la présence digitale du cabinet."
+    ],
+    "approach": [
+      "Refonte du design et de l'ergonomie.",
+      "Développement du site institutionnel et gestion des bugs."
+    ],
+    "contribution": [
+      "Conception et développement du site.",
+      "Pilotage du développement du site institutionnel."
+    ],
+    "results": [
+      "Site en ligne : cesddsarl.com."
+    ],
+    "resultsNote": "",
+    "cover": "",
+    "gallery": [],
+    "links": [
+      {
+        "label": "Voir le site",
+        "url": "https://www.cesddsarl.com/"
+      }
+    ],
+    "visibility": "public",
+    "lockedNote": ""
+  },
+  {
+    "id": "badge-intelligent-uac",
+    "title": "Badge intelligent UAC",
+    "category": "digital",
+    "org": "Université d'Abomey-Calavi (UAC)",
+    "period": "",
+    "status": "prototype",
+    "role": "",
+    "featured": false,
+    "summary": "Prototype web d'une solution d'accès au campus et de suivi automatique de présence, reposant sur une puce électronique et une logique d'IA.",
+    "tools": [
+      "Prototype web",
+      "Puce électronique",
+      "Logique d'IA"
+    ],
+    "context": "Contrôle d'accès au campus et suivi de présence des étudiants.",
+    "problem": "Automatiser l'accès au campus et le suivi de la présence.",
+    "objectives": [
+      "Démontrer le concept d'un badge intelligent à travers un prototype web."
+    ],
+    "approach": [
+      "Conception d'un prototype web présentant le fonctionnement : puce électronique et logique d'IA."
+    ],
+    "contribution": [
+      "Conception du prototype web."
+    ],
+    "results": [
+      "Prototype web en ligne."
+    ],
+    "resultsNote": "",
+    "cover": "",
+    "gallery": [],
+    "links": [
+      {
+        "label": "Voir le prototype",
+        "url": "https://iaproject.neocities.org/"
+      }
+    ],
+    "visibility": "public",
+    "lockedNote": ""
+  },
+  {
+    "id": "cahier-des-charges-enstic",
+    "title": "Cahier des charges du site institutionnel de l'ENSTIC",
+    "category": "digital",
+    "org": "ENSTIC",
+    "period": "",
+    "status": "conception",
+    "role": "Contributeur",
+    "featured": false,
+    "summary": "Cadrage fonctionnel et technique du futur site institutionnel de l'école : sécurité, ergonomie, visibilité.",
+    "tools": [
+      "Cahier des charges",
+      "Cadrage fonctionnel"
+    ],
+    "context": "L'ENSTIC prévoit un nouveau site institutionnel.",
+    "problem": "Définir clairement les besoins fonctionnels et techniques avant le développement.",
+    "objectives": [
+      "Formaliser les exigences de sécurité, d'ergonomie et de visibilité du futur site."
+    ],
+    "approach": [
+      "Cadrage fonctionnel et technique du projet."
+    ],
+    "contribution": [
+      "Contribution à la rédaction du cahier des charges."
+    ],
+    "results": [
+      "Livrable : cahier des charges."
+    ],
+    "resultsNote": "",
+    "cover": "",
+    "gallery": [],
+    "links": [],
+    "visibility": "public",
+    "lockedNote": ""
+  },
+  {
+    "id": "resilience-mangroves-sud-benin",
+    "title": "Résilience climatique des paysages de mangrove du Sud-Bénin",
+    "category": "durable",
+    "org": "CESDD",
+    "period": "2024",
+    "status": "realise",
+    "role": "Consultant projets",
+    "featured": true,
+    "summary": "Digitalisation des enquêtes, collecte terrain, rapports d'enquête et plateformes locales de sensibilisation.",
+    "tools": [
+      "Collecte digitale de données",
+      "Enquêtes de terrain"
+    ],
+    "context": "Projet de résilience climatique des paysages de mangrove dans le Sud-Bénin, avec un volet d'engagement communautaire.",
+    "problem": "Collecter des données de terrain fiables et mobiliser les communautés locales.",
+    "objectives": [
+      "Fiabiliser la collecte des données d'enquête.",
+      "Sensibiliser et impliquer les communautés locales."
+    ],
+    "approach": [
+      "Digitalisation des questionnaires d'enquête.",
+      "Collecte de données sur le terrain.",
+      "Rédaction des rapports d'enquête.",
+      "Mise en place de plateformes locales de sensibilisation."
+    ],
+    "contribution": [
+      "Digitalisation, collecte, rapports et appui aux plateformes locales de sensibilisation."
+    ],
+    "results": [
+      "Données plus fiables et reporting consolidé."
+    ],
+    "resultsNote": "",
+    "cover": "",
+    "gallery": [],
+    "links": [],
+    "visibility": "public",
+    "lockedNote": ""
+  },
+  {
+    "id": "digitalisation-enquetes-terrain",
+    "title": "Digitalisation des enquêtes de terrain",
+    "category": "durable",
+    "org": "CESDD",
+    "period": "2024 – 2025",
+    "status": "realise",
+    "role": "Consultant projets",
+    "featured": false,
+    "summary": "Outils de collecte digitale pour des missions de terrain, dont la mission « Plan d'action genre » du Ministère du Cadre de Vie et des Transports.",
+    "tools": [
+      "Collecte digitale de données",
+      "Questionnaires numériques"
+    ],
+    "context": "Missions d'études du cabinet nécessitant des enquêtes de terrain.",
+    "problem": "Passer de questionnaires papier à une collecte numérique plus fiable.",
+    "objectives": [
+      "Fiabiliser la collecte et faciliter le traitement des données."
+    ],
+    "approach": [
+      "Digitalisation des questionnaires d'enquête (mission « Plan d'action genre », projet mangroves)."
+    ],
+    "contribution": [
+      "Conception des questionnaires numériques."
+    ],
+    "results": [
+      "Données plus fiables et reporting consolidé."
+    ],
+    "resultsNote": "",
+    "cover": "",
+    "gallery": [],
+    "links": [],
+    "visibility": "public",
+    "lockedNote": ""
+  },
+  {
+    "id": "audit-environnemental-social-pavicc",
+    "title": "Mission d'audit environnemental et social du PAVICC",
+    "category": "durable",
+    "org": "Programme d'Adaptation des Villes aux Changements Climatiques (PAVICC)",
+    "period": "Sept. – déc. 2024",
+    "status": "contribution",
+    "role": "Enquêteur",
+    "featured": true,
+    "summary": "Audit terrain : inspections, contrôle de conformité, évaluation des impacts environnementaux et sociaux, recommandations correctives.",
+    "tools": [
+      "Audit environnemental et social",
+      "Inspection terrain",
+      "Consultation des parties prenantes"
+    ],
+    "context": "Le PAVICC accompagne l'adaptation des villes béninoises aux changements climatiques.",
+    "problem": "Vérifier la conformité environnementale, sociale et santé-sécurité des activités.",
+    "objectives": [
+      "Évaluer la conformité et les impacts, puis proposer des mesures correctives."
+    ],
+    "approach": [
+      "Analyse documentaire.",
+      "Inspections visuelles et contrôle de conformité.",
+      "Évaluation des impacts environnementaux et sociaux et des conditions de santé-sécurité.",
+      "Consultation des parties prenantes."
+    ],
+    "contribution": [
+      "Planification et conduite des activités d'audit terrain.",
+      "Formulation de recommandations correctives et contribution aux rapports d'audit."
+    ],
+    "results": [
+      "Livrable : contribution aux rapports d'audit."
+    ],
+    "resultsNote": "",
+    "cover": "",
+    "gallery": [],
+    "links": [],
+    "visibility": "public",
+    "lockedNote": ""
+  },
+  {
+    "id": "economie-circulaire-benin",
+    "title": "Plan d'actions pour l'économie circulaire du Bénin",
+    "category": "durable",
+    "org": "Ministère du Cadre de Vie et des Transports / BAD / Africa Circular",
+    "period": "2025",
+    "status": "contribution",
+    "role": "Participant",
+    "featured": false,
+    "summary": "Participation au processus d'élaboration du plan d'actions national pour l'économie circulaire.",
+    "tools": [
+      "Économie circulaire",
+      "Concertation multi-acteurs"
+    ],
+    "context": "Le Bénin a engagé l'élaboration d'un plan d'actions pour l'économie circulaire.",
+    "problem": "",
+    "objectives": [],
+    "approach": [],
+    "contribution": [
+      "Participation au processus d'élaboration (attestation de participation)."
+    ],
+    "results": [],
+    "resultsNote": "",
+    "cover": "",
+    "gallery": [],
+    "links": [],
+    "visibility": "public",
+    "lockedNote": ""
+  },
+  {
+    "id": "publication-ia-dechets-ganvie",
+    "title": "IA et gestion durable des déchets solides à Ganvié",
+    "category": "durable",
+    "org": "Publication",
+    "period": "",
+    "status": "publie",
+    "role": "Auteur",
+    "featured": false,
+    "summary": "« Exploiter l'intelligence artificielle pour une gestion durable des déchets solides à Ganvié : défis et opportunités ».",
+    "tools": [
+      "Intelligence artificielle",
+      "Gestion des déchets",
+      "Développement territorial"
+    ],
+    "context": "Ganvié, cité lacustre du lac Nokoué, fait face à d'importants défis de gestion des déchets solides.",
+    "problem": "Comment l'intelligence artificielle peut-elle contribuer à une gestion plus durable des déchets dans ce contexte ?",
+    "objectives": [
+      "Analyser les défis et les opportunités de l'IA pour la gestion des déchets à Ganvié."
+    ],
+    "approach": [],
+    "contribution": [
+      "Rédaction de la publication."
+    ],
+    "results": [
+      "Publication en ligne."
+    ],
+    "resultsNote": "",
+    "cover": "",
+    "gallery": [],
+    "links": [
+      {
+        "label": "Lire la publication",
+        "url": "https://lnkd.in/eAqzECec"
+      }
+    ],
+    "visibility": "public",
+    "lockedNote": ""
+  }
+]

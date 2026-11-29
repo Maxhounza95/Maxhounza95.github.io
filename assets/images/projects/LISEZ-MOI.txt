@@ -1,0 +1,1 @@
+Déposez ici les captures de chaque projet, dans un sous-dossier portant l'identifiant du projet (ex. ouverture-nouveaux-marches/).

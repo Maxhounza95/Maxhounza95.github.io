@@ -1,0 +1,315 @@
+{
+  "timeline": [
+    {
+      "type": "exp",
+      "date": "Depuis sept. 2026",
+      "title": "Data Analyst Junior",
+      "org": "GOZEM – Africa's Super App · Cotonou",
+      "pillar": "data",
+      "items": [
+        "Extraction, traitement et analyse des données opérationnelles en SQL sur Google BigQuery.",
+        "Analyses de l'activité pour le pilotage et la prise de décision.",
+        "Structuration des données qui alimentent le suivi des indicateurs.",
+        "Fichier de suivi des accidents : fiabilisation et révision du calcul de gravité avec l'équipe ESG (en cours).",
+        "Outil Google Apps Script de détection des permis et pièces d'identité expirés ou proches de l'expiration (en cours).",
+        "Contribution à la création d'un outil RH et administratif (livré)."
+      ]
+    },
+    {
+      "type": "exp",
+      "date": "Août 2025 – sept. 2026",
+      "title": "Project Specialist",
+      "org": "GOZEM – Africa's Super App · Cotonou",
+      "pillar": "ops",
+      "items": [
+        "Structuration de la capacité d'ouverture de nouveaux marchés (objectifs : −30 % sur le coût de collecte des données, −30 à 50 % sur le délai de lancement des villes).",
+        "Digitalisation de processus opérationnels ; conception et déploiement d'outils de suivi.",
+        "Formalisation et documentation des processus métiers ; suivi des indicateurs opérationnels.",
+        "Amélioration du traitement des tickets avec les équipes support et opérations (objectif : plus de 50 % résolus en moins d'une heure).",
+        "Coordination des équipes opérationnelles et formation des utilisateurs.",
+        "Contribution à l'étude de positionnement de Gozem Money et au développement du paiement marchand."
+      ]
+    },
+    {
+      "type": "exp",
+      "date": "Août 2024 – juil. 2025",
+      "title": "Chef du Département Secrétariat & Ressources Humaines",
+      "org": "CESDD · Cotonou",
+      "pillar": "ops",
+      "items": [
+        "Pilotage du recrutement, de la sélection et de l'intégration du personnel.",
+        "Analyse des données RH et rapports d'aide à la décision pour la direction.",
+        "Organisation administrative et suivi des ressources humaines."
+      ]
+    },
+    {
+      "type": "exp",
+      "date": "Avril 2024 – mars 2025",
+      "title": "Responsable Communication / Consultant projets",
+      "org": "CESDD · Cotonou & Sud-Bénin",
+      "pillar": "digital",
+      "items": [
+        "Stratégie de communication interne et externe ; présence digitale du cabinet.",
+        "Conception et développement du site web du CESDD et de systèmes d'information écologique.",
+        "Digitalisation des questionnaires de la mission « Plan d'action genre » (Ministère du Cadre de Vie et des Transports).",
+        "Projet de résilience climatique des paysages de mangrove : enquêtes digitalisées, collecte terrain, rapports, plateformes locales de sensibilisation.",
+        "Comité d'organisation de la 1re édition d'un événement national sur le leadership féminin."
+      ]
+    },
+    {
+      "type": "exp",
+      "date": "Sept. – déc. 2024",
+      "title": "Enquêteur – Mission d'audit environnemental et social",
+      "org": "PAVICC · Bénin",
+      "pillar": "durable",
+      "items": [
+        "Audit terrain : analyse documentaire, inspections visuelles, contrôle de conformité.",
+        "Évaluation des impacts environnementaux et sociaux et des conditions de santé-sécurité ; consultation des parties prenantes.",
+        "Recommandations correctives et contribution aux rapports d'audit."
+      ]
+    },
+    {
+      "type": "exp",
+      "date": "Févr. – avril 2024",
+      "title": "Assistant Chargé d'Études Commercial et Marketing",
+      "org": "CESDD · Cotonou",
+      "pillar": "durable",
+      "items": [
+        "Études de marché sur le secteur du développement durable.",
+        "Prospection de clients ; appels d'offres et propositions techniques et financières.",
+        "Coordination d'événements, webinaires et conférences."
+      ]
+    },
+    {
+      "type": "exp",
+      "date": "Déc. 2023 – févr. 2024",
+      "title": "Consultant Junior en Transformation Digitale",
+      "org": "Divine Services KE · Bénin",
+      "pillar": "digital",
+      "items": [
+        "Charte graphique et maquette web en HTML5 pour améliorer l'expérience client."
+      ]
+    },
+    {
+      "type": "exp",
+      "date": "Nov. 2021 – déc. 2023",
+      "title": "Enseignant formateur",
+      "org": "Woao Musique",
+      "pillar": "ops",
+      "items": [
+        "Séances pédagogiques pour enfants, adultes et groupes, notamment en milieu scolaire."
+      ]
+    },
+    {
+      "type": "exp",
+      "date": "Juil. 2019 – 2021",
+      "title": "Conseiller clientèle (2020 – 2021) · Commercial (2019 – 2020)",
+      "org": "Genius Lite",
+      "pillar": "ops",
+      "items": [
+        "Vente de produits GSM et informatiques ; portefeuille clients et stocks.",
+        "Service après-vente, réclamations et suivi client multicanal."
+      ]
+    },
+    {
+      "type": "edu",
+      "date": "2025",
+      "title": "Master Professionnel en Conception, Gestion et Évaluation des Projets Numériques de Développement Territorial",
+      "org": "ENSTIC",
+      "pillar": "durable",
+      "items": []
+    },
+    {
+      "type": "edu",
+      "date": "2024",
+      "title": "Formation en gestion de projet de développement numérique : conception de site et développement de fonctionnalités web",
+      "org": "École Internationale de Graphisme du Bénin",
+      "pillar": "digital",
+      "items": []
+    },
+    {
+      "type": "edu",
+      "date": "2020",
+      "title": "Licence en Marketing, Communication et Commerce",
+      "org": "Institut Supérieur de Management Adonaï",
+      "pillar": "ops",
+      "items": []
+    }
+  ],
+  "education": [
+    {
+      "year": "2025",
+      "title": "Master Professionnel en Conception, Gestion et Évaluation des Projets Numériques de Développement Territorial",
+      "school": "École Nationale des Sciences et Techniques de l'Information et de la Communication (ENSTIC)",
+      "featured": true
+    },
+    {
+      "year": "2024",
+      "title": "Formation en gestion de projet de développement numérique : conception de site et développement de fonctionnalités web",
+      "school": "École Internationale de Graphisme du Bénin"
+    },
+    {
+      "year": "2020",
+      "title": "Licence en Marketing, Communication et Commerce",
+      "school": "Institut Supérieur de Management Adonaï"
+    }
+  ],
+  "certifications": [
+    {
+      "category": "Management, stratégie et excellence opérationnelle",
+      "pillar": "ops",
+      "items": [
+        {
+          "title": "L'excellence opérationnelle en pratique",
+          "org": "ESSEC Business School",
+          "year": "2026",
+          "verifyUrl": ""
+        },
+        {
+          "title": "Réussir le changement",
+          "org": "ESSEC Business School",
+          "year": "2026",
+          "verifyUrl": ""
+        },
+        {
+          "title": "L'innovation managériale en pratique",
+          "org": "ESSEC Business School",
+          "year": "2026",
+          "verifyUrl": ""
+        },
+        {
+          "title": "Devenir entrepreneur du changement",
+          "org": "HEC Paris",
+          "year": "2026",
+          "verifyUrl": ""
+        },
+        {
+          "title": "Fondamentaux du management et de la planification stratégique",
+          "org": "University of California, Irvine",
+          "year": "2026",
+          "verifyUrl": ""
+        },
+        {
+          "title": "Introduction to Negotiation: A Strategic Playbook for Becoming a Principled and Persuasive Negotiator",
+          "org": "Yale University",
+          "year": "2026",
+          "verifyUrl": ""
+        }
+      ]
+    },
+    {
+      "category": "Gestion de projet",
+      "pillar": "digital",
+      "items": [
+        {
+          "title": "Gestion de projet : les bases de la réussite",
+          "org": "University of California, Irvine",
+          "year": "2026",
+          "verifyUrl": ""
+        },
+        {
+          "title": "Initier et planifier des projets",
+          "org": "University of California, Irvine",
+          "year": "2026",
+          "verifyUrl": ""
+        },
+        {
+          "title": "Budgétisation et planification de projets",
+          "org": "University of California, Irvine",
+          "year": "2026",
+          "verifyUrl": ""
+        },
+        {
+          "title": "Gérer les risques et les modifications d'un projet",
+          "org": "University of California, Irvine",
+          "year": "2026",
+          "verifyUrl": ""
+        }
+      ]
+    },
+    {
+      "category": "Données, outils numériques et finance",
+      "pillar": "data",
+      "items": [
+        {
+          "title": "Outils Google Workspace",
+          "org": "Google",
+          "year": "2026",
+          "verifyUrl": ""
+        },
+        {
+          "title": "Création d'un état financier avec Microsoft Excel",
+          "org": "Coursera",
+          "year": "2026",
+          "verifyUrl": ""
+        },
+        {
+          "title": "Les fondamentaux de la finance",
+          "org": "University of Pennsylvania",
+          "year": "2026",
+          "verifyUrl": ""
+        },
+        {
+          "title": "Développement web front-end",
+          "org": "Simplilearn",
+          "year": "2024",
+          "verifyUrl": ""
+        }
+      ]
+    },
+    {
+      "category": "Développement durable et territorial",
+      "pillar": "durable",
+      "items": [
+        {
+          "title": "Attestation de participation au processus d'élaboration du plan d'actions pour l'économie circulaire du Bénin",
+          "org": "Ministère du Cadre de Vie et des Transports / BAD / Africa Circular",
+          "year": "2025",
+          "verifyUrl": ""
+        },
+        {
+          "title": "Mobilités urbaines en Afrique",
+          "org": "AFD, Codatu, Université Senghor",
+          "year": "2025",
+          "verifyUrl": ""
+        },
+        {
+          "title": "Gestion des déchets plastiques et Convention de Bâle",
+          "org": "UNITAR",
+          "year": "2024",
+          "verifyUrl": ""
+        }
+      ]
+    },
+    {
+      "category": "Communication, marque et langues",
+      "pillar": "data",
+      "items": [
+        {
+          "title": "Brand Management: Aligning Business, Brand and Behaviour",
+          "org": "University of London",
+          "year": "2026",
+          "verifyUrl": ""
+        },
+        {
+          "title": "Identité de marque et stratégie",
+          "org": "IE – Reinventing Higher Education",
+          "year": "2026",
+          "verifyUrl": ""
+        },
+        {
+          "title": "Storytelling et influence : communiquer pour convaincre",
+          "org": "Macquarie University",
+          "year": "2026",
+          "verifyUrl": ""
+        },
+        {
+          "title": "Certificate of Participation",
+          "org": "American Language Centre",
+          "year": "2020",
+          "verifyUrl": ""
+        }
+      ]
+    }
+  ]
+}
