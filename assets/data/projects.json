@@ -595,6 +595,8 @@
     "status": "publie",
     "role": "Auteur",
     "featured": false,
+    "visibility": "anonymise",
+    "lockedNote": "",
     "summary": "« Exploiter l'intelligence artificielle pour une gestion durable des déchets solides à Ganvié : défis et opportunités ».",
     "tools": [
       "Intelligence artificielle",
@@ -621,8 +623,6 @@
         "label": "Lire la publication",
         "url": "https://lnkd.in/eAqzECec"
       }
-    ],
-    "visibility": "public",
-    "lockedNote": ""
+    ]
   }
 ]
