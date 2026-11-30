@@ -3,18 +3,18 @@
     "id": "analyses-donnees-operationnelles",
     "title": "Analyses de données opérationnelles",
     "category": "data",
+    "status": "en-cours",
     "org": "Gozem – Africa's Super App",
     "period": "Depuis sept. 2026",
-    "status": "en-cours",
     "role": "Data Analyst Junior",
-    "featured": false,
     "tools": [
       "SQL",
       "Google BigQuery",
       "Google Sheets"
     ],
     "visibility": "verrouille",
-    "lockedNote": ""
+    "lockedNote": "",
+    "featured": false
   },
   {
     "id": "donnees-financement",
