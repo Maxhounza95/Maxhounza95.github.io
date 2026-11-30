@@ -298,12 +298,20 @@
     "title": "Refonte du site web du CESDD",
     "category": "digital",
     "org": "Cabinet d'Études Stratégiques pour le Développement Durable (CESDD)",
-    "period": "",
+    "period": "2024",
     "status": "livre",
     "role": "Responsable Communication / Consultant projets",
     "featured": true,
+    "visibility": "public",
+    "lockedNote": "",
     "summary": "Refonte complète du site du cabinet (design, ergonomie, présentation des prestations) et développement du site institutionnel.",
-    "tools": [],
+    "tools": [
+      "PHP",
+      "HTML",
+      "CSS",
+      "SQL",
+      "Java Script"
+    ],
     "context": "Le CESDD, cabinet d'études en développement durable, avait besoin d'une présence en ligne à la hauteur de son expertise.",
     "problem": "Moderniser le site et mieux présenter les prestations du cabinet.",
     "objectives": [
@@ -323,16 +331,27 @@
       "Site en ligne : cesddsarl.com."
     ],
     "resultsNote": "",
-    "cover": "",
-    "gallery": [],
+    "cover": "assets/images/projects/site-web-cesdd/couverture-mx3csiim.webp",
+    "gallery": [
+      {
+        "src": "assets/images/projects/site-web-cesdd/capture-2-mx3cx15t.webp",
+        "alt": ""
+      },
+      {
+        "src": "assets/images/projects/site-web-cesdd/capture-4-mx3dsqx4.webp",
+        "alt": ""
+      },
+      {
+        "src": "assets/images/projects/site-web-cesdd/capture-3-mx3dstf2.webp",
+        "alt": ""
+      }
+    ],
     "links": [
       {
         "label": "Voir le site",
         "url": "https://www.cesddsarl.com/"
       }
-    ],
-    "visibility": "public",
-    "lockedNote": ""
+    ]
   },
   {
     "id": "badge-intelligent-uac",
